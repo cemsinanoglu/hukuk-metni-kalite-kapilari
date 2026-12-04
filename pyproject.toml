@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hukuk-metni-kalite-kapilari"
+version = "0.1.0"
+description = "Pre-send checks for Turkish legal text: plain-language metrics, unverified absolute claims, safe find-and-replace."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Av. Cem Sinanoğlu"}]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["turkish", "legal", "plain-language", "readability", "linting"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Natural Language :: Turkish",
+  "Programming Language :: Python :: 3",
+  "Topic :: Text Processing :: Linguistic",
+]
+
+[project.scripts]
+hukuk-dil-olcer = "hukuk_dil_olcer:main"
+kesin-ifade = "kesin_ifade:main"
+guvenli-duzelt = "guvenli_duzelt:main"
+
+[tool.setuptools]
+py-modules = ["hukuk_dil_olcer", "kesin_ifade", "guvenli_duzelt"]
